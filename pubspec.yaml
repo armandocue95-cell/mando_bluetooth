@@ -1,8 +1,19 @@
-mando-bluetooth/
-  pubspec.yaml  <- ESTE VA SUELTO, AQUÍ AFUERA
-  lib/
-    main.dart
-    theme/colores.dart
-    servicios/bluetooth.dart
-    pantallas/inicio.dart
-    ... todos los demás adentro de lib/
+name: mando_bluetooth
+description: Mando Bluetooth
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_bluetooth_serial: ^0.4.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
